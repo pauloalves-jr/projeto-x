@@ -1,0 +1,105 @@
+{
+  "content": [
+    {
+      "id": "7530cce0",
+      "settings": {
+        "content_width_mobile": { "unit": "px", "size": 500, "sizes": [] },
+        "background_background": "classic",
+        "margin": { "unit": "px", "top": "30", "right": 0, "bottom": "0", "left": 0, "isLinked": false },
+        "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": false },
+        "margin_mobile": { "unit": "px", "top": "40", "right": 0, "bottom": "0", "left": 0, "isLinked": false },
+        "animation": "zoomIn",
+        "animation_duration": "fast",
+        "animation_delay": 100
+      },
+      "elements": [
+        {
+          "id": "15f4b41b",
+          "settings": {
+            "_column_size": 100,
+            "background_background": "classic",
+            "background_color": "#3D3D3DE8",
+            "border_border": "none",
+            "border_width": { "unit": "px", "top": "4", "right": "4", "bottom": "4", "left": "4", "isLinked": true },
+            "border_color": "#0100FF",
+            "border_radius": { "unit": "px", "top": "20", "right": "20", "bottom": "20", "left": "20", "isLinked": true },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": { "horizontal": 0, "vertical": 0, "blur": 13, "spread": 7, "color": "rgba(0,0,0,0.5)" },
+            "margin": { "unit": "px", "top": "0", "right": "110", "bottom": "0", "left": "110", "isLinked": false },
+            "margin_mobile": { "unit": "px", "top": "0", "right": "10", "bottom": "0", "left": "10", "isLinked": false }
+          },
+          "elements": [
+            {
+              "id": "7e17466a",
+              "settings": {
+                "image": {
+                  "id": 24,
+                  "url": "https://mentoriadiscipuloninja.shop/wp-content/uploads/2025/04/introducting_artizynt.png"
+                },
+                "width_mobile": { "unit": "%", "size": 90, "sizes": [] },
+                "_margin": { "unit": "px", "top": "20", "right": "0", "bottom": "0", "left": "0", "isLinked": false },
+                "_margin_mobile": { "unit": "px", "top": "10", "right": "0", "bottom": "-20", "left": "0", "isLinked": false },
+                "link_to": "custom",
+                "width": { "unit": "%", "size": 45, "sizes": [] }
+              },
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "6919e461",
+              "settings": {
+                "title": "Kostenloser Versand in den USA + 57% Rabatt nach <u><span id=\"cidade\"></span></u>!<br><b>Aktionscode gültig bis:</b><span style=\"color:#FF9500;\"><div id=\"descounttime\">14. Mai</div>",
+                "align": "center",
+                "title_color": "#FFFFFF"
+              },
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "63076623",
+              "settings": {
+                "title": "*Sonderpreis nur heute garantiert!",
+                "align": "center",
+                "title_color": "#CC0000"
+              },
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "5e4bda3c",
+              "settings": {
+                "text": "HIER KLICKEN, UM DAS ANGEBOT FREIZUSCHALTEN",
+                "align": "center",
+                "background_color": "#FCC819",
+                "button_text_color": "#000000"
+              },
+              "widgetType": "button",
+              "elType": "widget"
+            }
+          ],
+          "elType": "column"
+        }
+      ],
+      "elType": "section"
+    },
+    {
+      "id": "1ef8f54b",
+      "settings": {
+        "padding": { "unit": "px", "top": "0", "right": "7", "bottom": "50", "left": "7", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "954afa",
+          "settings": {
+            "editor": "<p>Bitte beachten Sie, dass die von uns bereitgestellten Informationen keinen Ersatz für eine Beratung durch einen qualifizierten Arzt darstellen. Informieren Sie Ihren Arzt über Änderungen Ihres Lebensstils.</p><p>Aussagen auf dieser Website wurden nicht von der Food and Drug Administration bewertet. Die Produkte sind nicht zur Diagnose, Behandlung, Heilung oder Vorbeugung von Krankheiten bestimmt.</p><p>Copyright SEU DOMINIO © 2024 | Alle Rechte vorbehalten</p>",
+            "align": "center"
+          },
+          "widgetType": "text-editor",
+          "elType": "widget"
+        }
+      ],
+      "elType": "container"
+    }
+  ]
+}
